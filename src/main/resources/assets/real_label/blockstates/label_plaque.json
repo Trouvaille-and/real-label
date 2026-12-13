@@ -1,0 +1,20 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "real_label:block/label_plaque",
+      "y": 0
+    },
+    "facing=east": {
+      "model": "real_label:block/label_plaque",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "real_label:block/label_plaque",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "real_label:block/label_plaque",
+      "y": 270
+    }
+  }
+}

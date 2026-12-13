@@ -1,0 +1,19 @@
+{
+  "item.real_label.paper_label": "Paper Label",
+  "item.real_label.charcoal_pencil": "Charcoal Pencil",
+  "block.real_label.label_plaque": "Container Plaque",
+  "real_label.signed": "%s · by %s",
+  "real_label.need_labels": "This stack needs %s matching labels. Split it first if needed.",
+  "real_label.written": "Labels written",
+  "real_label.generic.powder": "Powder",
+  "real_label.generic.wood": "Log",
+  "real_label.generic.block": "Block",
+  "real_label.generic.clothing": "Wearable",
+  "real_label.generic.tool": "Tool",
+  "real_label.generic.food": "Food",
+  "real_label.generic.boat": "Boat",
+  "real_label.generic.item": "Item",
+  "real_label.editor.title": "Write a label",
+  "real_label.editor.save": "Write",
+  "real_label.editor.limit": "Up to %s characters"
+}

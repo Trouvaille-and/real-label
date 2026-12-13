@@ -1,0 +1,19 @@
+{
+  "item.real_label.paper_label": "纸标签",
+  "item.real_label.charcoal_pencil": "炭笔",
+  "block.real_label.label_plaque": "容器铭牌",
+  "real_label.signed": "%s（%s 书）",
+  "real_label.need_labels": "这一叠需要 %s 张相同标签，可以先拆小再贴",
+  "real_label.written": "标签已写好",
+  "real_label.generic.powder": "粉末",
+  "real_label.generic.wood": "原木",
+  "real_label.generic.block": "方块",
+  "real_label.generic.clothing": "穿戴物",
+  "real_label.generic.tool": "工具",
+  "real_label.generic.food": "食物",
+  "real_label.generic.boat": "船",
+  "real_label.generic.item": "物品",
+  "real_label.editor.title": "书写标签",
+  "real_label.editor.save": "写入",
+  "real_label.editor.limit": "最多 %s 个字符"
+}

@@ -1,0 +1,18 @@
+{
+  "replace": false,
+  "values": [
+    "minecraft:sugar",
+    "minecraft:bone_meal",
+    "minecraft:gunpowder",
+    "minecraft:glowstone_dust",
+    "minecraft:redstone",
+    {
+      "id": "real_material:soda_ash",
+      "required": false
+    },
+    {
+      "id": "real_chem:salt",
+      "required": false
+    }
+  ]
+}
