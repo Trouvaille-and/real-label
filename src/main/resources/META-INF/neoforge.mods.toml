@@ -5,6 +5,7 @@ license="All Rights Reserved"
 modId="real_label"
 version="0.1.0"
 displayName="REAL · 标签与铭牌"
+logoFile="real-icon.png"
 description="书写、辨识、物品标签和容器铭牌"
 [[dependencies.real_label]]
 modId="neoforge"
